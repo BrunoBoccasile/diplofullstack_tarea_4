@@ -45,7 +45,7 @@ Se renderizan al menos 3 tarjetas reutilizando el mismo componente, cada una con
 
 ## Capturas de pantalla
 
-<img src="./assets/images/captura1.png" alt="Captura1">
+<img src="./src/assets/images/captura1.png" alt="Captura1">
 
 
 ## Créditos
